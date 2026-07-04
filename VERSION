@@ -1,0 +1,34 @@
+# VoidDev Kit - Version Information
+version = "1.0"
+codename = "Vision"
+release_date = "2026-07-04"
+
+[components]
+void_linux = "latest"
+wsl_version = "2"
+docker_desktop = "latest"
+
+[tools]
+python = "3"
+nodejs = "latest"
+java = "17"
+maven = "latest"
+
+[ai]
+claude_code = "latest"
+codex = "latest"
+kilo = "latest"
+qwen = "latest"
+open_webui = "main"
+
+[computer_vision]
+yolo = "ultralytics"
+paddleocr = "latest"
+
+[projects]
+visionscaninsights = "included"
+
+[backup]
+size_gb = "14.17"
+format = "tar"
+created = "2026-07-04"
